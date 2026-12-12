@@ -37,7 +37,7 @@ containers_conf=$etc/containers.json
 lock=/run/anorak/install.lock
 repo=greywolflabs/Anorak
 # the release this copy installs, written in by the release build (docs/anorak/releases.md); the repo's copy has none
-release_tag='v0.2.0-beta.13'
+release_tag='v0.2.0-beta.14'
 # what the container check runs, pinned by digest; amd64 and arm64
 test_image=docker.io/library/busybox:1.37.0@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
 min_podman=4.9.0 # Ubuntu 24.04's, the oldest of the supported systems
